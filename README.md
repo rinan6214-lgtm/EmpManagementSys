@@ -2,6 +2,9 @@
 
 A full-stack, MVC-compliant web application designed for the Advanced Java Project (Assignment 10). This system provides secure, role-based access control, comprehensive CRUD capabilities, automated SMTP email dispatch, and dynamic table views.
 
+![](https://ik.imagekit.io/arjmr0axl/1000125227.jpg)
+![](https://ik.imagekit.io/arjmr0axl/1000125228.jpg)
+![](https://ik.imagekit.io/arjmr0axl/1000125229.jpg)
 ## 🛠️ Technologies Used
 * **Core Language:** Java EE (JSP & Servlets)
 * **Database Management:** MySQL 8.0+
